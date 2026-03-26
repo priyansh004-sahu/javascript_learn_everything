@@ -13,6 +13,7 @@ body {
 :root {
     /* background colors */
     --bg-primary-color: #1e1e1e;
+    --bg-fill-color: #fdfdfc;
 
     /* text colors */
     --text-primary-color: #fff;
@@ -83,4 +84,8 @@ section .infos {
 }
 .block {
     border: var(--border-width) solid var(--border-board-color);
+}
+
+.fill{
+    background-color: var(--bg-fill-color);
 }
