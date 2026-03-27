@@ -14,6 +14,7 @@ body {
     /* background colors */
     --bg-primary-color: #1e1e1e;
     --bg-fill-color: #fdfdfc;
+    --bg-food-color: red;
 
     /* text colors */
     --text-primary-color: #fff;
@@ -55,6 +56,19 @@ section {
     height: 100%;
 }
 
+.btn {
+    padding: var(--space--sm) var(--space--md);
+    border: none;
+    border-radius: var(--border-radius-md);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
 section {
     padding: var(--space--xl);
     display: flex;
@@ -79,13 +93,47 @@ section .infos {
     border: var(--border-width) solid var(--border-board-color);
     flex-grow: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
-    grid-template-rows: repeat(auto-fill, minmax(80px, 1fr));
-}
-.block {
-    border: var(--border-width) solid var(--border-board-color);
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(50px, 1fr));
 }
 
-.fill{
+.block {
+    /* border: var(--border-width) solid var(--border-board-color); */
+    border-radius: 1%;
+    background-color: #a2d149;
+}
+
+.fill {
     background-color: var(--bg-fill-color);
+}
+
+.food {
+    background-color: var(--bg-food-color);
+}
+
+.modal {
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    background-color: #35353587;
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.start-game,
+.game-over {
+
+    padding: var(--space--xl);
+    border-radius: var(--border-radius-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space--lg)
+}
+
+.modal .game-over {
+    display: none;
 }
